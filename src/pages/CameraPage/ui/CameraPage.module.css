@@ -1,0 +1,48 @@
+.CameraPage {
+  width: 100vw;
+  height: 100vh;
+  background-color: white;
+  box-sizing: border-box;
+  padding: 30px;
+  text-align: center;
+}
+
+.header {
+  color: black;
+  font-size: 24px;
+}
+
+.video {
+  width: 80%;
+  aspect-ratio: 16/9;
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+}
+
+@media (max-width: 900px) {
+  .video {
+    border-radius: 15px;
+  }
+  .header {
+    font-size: 20px;
+  }
+}
+@media (max-width: 700px) {
+  .video {
+    width: 90%;
+  }
+  .header {
+    font-size: 16px;
+  }
+}
+@media (max-width: 500px) {
+  .CameraPage {
+    padding: 15px;
+  }
+  .video {
+    width: 100%;
+    border-radius: 10px;
+  }
+}
+
+/*# sourceMappingURL=CameraPage.module.css.map */
